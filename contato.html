@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato • Dias Portões Serralheria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://wa.me/5511912232865?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento" class="whatsapp-float" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<header>
+  <div class="logo">Dias Portões Serralheria</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="portoes.html">Portões</a>
+    <a href="projetos.html">Projetos</a>
+    <a href="contato.html" class="active">Contato</a>
+  </nav>
+</header>
+
+<section class="contact-section">
+  <h2>Entre em Contato</h2>
+  <form id="contactForm">
+    <input type="text" id="nome" placeholder="Seu nome" required>
+    <input type="email" id="email" placeholder="Seu email" required>
+    <textarea id="msg" placeholder="Descreva seu projeto ou necessidade" required></textarea>
+    <button type="button" onclick="enviarMensagem()">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<script>
+function enviarMensagem()
+  let nome = document.getElementById("nome").value;
+  let email = document.getElementById("email").value;
+  let msg = document.getElementById("msg").value;
+
+  let link = `https://wa.me/5511912232865?text=Olá,%20meu 
+  

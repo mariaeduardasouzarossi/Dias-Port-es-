@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos • Dias Portões Serralheria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://wa.me/5511912232865?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento" class="whatsapp-float" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+<header>
+  <div class="logo">Dias Portões Serralheria</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="clientes.html">Clientes</a>
+    <a href="portoes.html">Portões</a>
+    <a href="projetos.html" class="active">Projetos</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<section style="margin-top:120px;">
+  <h2>Projetos Realizados</h2>
+  <div class="galeria">
+    <img src="imagens/portão1.jpeg" alt="Projeto 1" onclick="abrirModal(this)">
+    <img src="imagens/portão2.jpeg" alt="Projeto 2" onclick="abrirModal(this)">
+    <img src="imagens/portão3.jpeg" alt="Projeto 3" onclick="abrirModal(this)">
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <span class="close" onclick="fecharModal()">&times;</span>
+  <img class="modal-content" id="modalImg">
+  <div id="caption"></div>
+</div>
+
+<script>
+function abrirModal(img){
+  document.getElementById('modal').style.display='block';
+  document.getElementById('modalImg').src = img.src;
+  document.getElementById('caption').innerHTML = img.alt;
+}
+function fecharModal(){
+  document.getElementById('modal').style.display='none';
+}
+</script>
+
+<footer>
+Dias Portões Serralheria • (11) 91223-2865 • © 2025
+</footer>
+</body>
+</html>
